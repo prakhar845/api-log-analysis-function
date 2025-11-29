@@ -1,0 +1,2 @@
+# No external dependencies required (Standard Library only)
+# Runtime: Python 3.8+
